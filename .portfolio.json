@@ -6,7 +6,7 @@
   "category": "games",
   "visibility": "public",
   "interactiveStage": true,
-  "priority": 100,
+  "priority": 95,
   "tags": [
     "Canvas 2D",
     "Game Loop",
