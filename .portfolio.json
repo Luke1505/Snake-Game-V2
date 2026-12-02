@@ -1,0 +1,24 @@
+{
+  "$schema": "https://megaluke.de/portfolio.schema.json",
+  "title": "Material Expressive Snake",
+  "tagline": "Multi-speed toroidal arcade snake ported from Python to HTML5 Canvas.",
+  "description": "Ported directly from Snake-Game-V2, keeping Slow (10 FPS), Medium (20 FPS), and Fast (30 FPS) speed tiers with score multipliers, +0.5 FPS per fruit escalation, edge-wrapping walls, 1P/2P modes, and local high scores.",
+  "category": "games",
+  "visibility": "public",
+  "interactiveStage": true,
+  "priority": 100,
+  "tags": [
+    "Canvas 2D",
+    "Game Loop",
+    "Python Port"
+  ],
+  "highlights": [
+    "1P Solo & 2P Local Versus (WASD vs Arrow keys) with live score multipliers",
+    "Slow / Medium / Fast speeds with +0.5 tps fruit acceleration and toroidal wrap"
+  ],
+  "preview": {
+    "type": "widget",
+    "widgetId": "snake",
+    "label": "Playable Canvas Game"
+  }
+}
